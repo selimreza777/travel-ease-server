@@ -1,0 +1,18 @@
+# Node modules folder (ignore all dependencies)
+node_modules/
+
+# Environment variables (sensitive info)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build / distribution folders
+dist/
+build/
+
+# OS-specific hidden files
+.DS_Store
+Thumbs.db
